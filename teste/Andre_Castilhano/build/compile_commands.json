@@ -1,0 +1,74 @@
+[
+{
+  "directory": "/home/andrezin/alarm/Andre_Castilhano/build",
+  "command": "/usr/bin/c++ -I/home/andrezin/alarm/Andre_Castilhano/include -isystem /home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/include -O3 -DNDEBUG -std=gnu++20 -o CMakeFiles/gate.dir/src/main.cpp.o -c /home/andrezin/alarm/Andre_Castilhano/src/main.cpp",
+  "file": "/home/andrezin/alarm/Andre_Castilhano/src/main.cpp",
+  "output": "/home/andrezin/alarm/Andre_Castilhano/build/CMakeFiles/gate.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/andrezin/alarm/Andre_Castilhano/build",
+  "command": "/usr/bin/c++ -I/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/include -O3 -DNDEBUG -std=gnu++20 -Wall -Wextra -pedantic -Werror -o _deps/libnop-build/CMakeFiles/libnop.dir/src/action.cpp.o -c /home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/action.cpp",
+  "file": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/action.cpp",
+  "output": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-build/CMakeFiles/libnop.dir/src/action.cpp.o"
+},
+{
+  "directory": "/home/andrezin/alarm/Andre_Castilhano/build",
+  "command": "/usr/bin/c++ -I/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/include -O3 -DNDEBUG -std=gnu++20 -Wall -Wextra -pedantic -Werror -o _deps/libnop-build/CMakeFiles/libnop.dir/src/attribute.cpp.o -c /home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/attribute.cpp",
+  "file": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/attribute.cpp",
+  "output": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-build/CMakeFiles/libnop.dir/src/attribute.cpp.o"
+},
+{
+  "directory": "/home/andrezin/alarm/Andre_Castilhano/build",
+  "command": "/usr/bin/c++ -I/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/include -O3 -DNDEBUG -std=gnu++20 -Wall -Wextra -pedantic -Werror -o _deps/libnop-build/CMakeFiles/libnop.dir/src/condition.cpp.o -c /home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/condition.cpp",
+  "file": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/condition.cpp",
+  "output": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-build/CMakeFiles/libnop.dir/src/condition.cpp.o"
+},
+{
+  "directory": "/home/andrezin/alarm/Andre_Castilhano/build",
+  "command": "/usr/bin/c++ -I/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/include -O3 -DNDEBUG -std=gnu++20 -Wall -Wextra -pedantic -Werror -o _deps/libnop-build/CMakeFiles/libnop.dir/src/fbe.cpp.o -c /home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/fbe.cpp",
+  "file": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/fbe.cpp",
+  "output": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-build/CMakeFiles/libnop.dir/src/fbe.cpp.o"
+},
+{
+  "directory": "/home/andrezin/alarm/Andre_Castilhano/build",
+  "command": "/usr/bin/c++ -I/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/include -O3 -DNDEBUG -std=gnu++20 -Wall -Wextra -pedantic -Werror -o _deps/libnop-build/CMakeFiles/libnop.dir/src/instigation.cpp.o -c /home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/instigation.cpp",
+  "file": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/instigation.cpp",
+  "output": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-build/CMakeFiles/libnop.dir/src/instigation.cpp.o"
+},
+{
+  "directory": "/home/andrezin/alarm/Andre_Castilhano/build",
+  "command": "/usr/bin/c++ -I/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/include -O3 -DNDEBUG -std=gnu++20 -Wall -Wextra -pedantic -Werror -o _deps/libnop-build/CMakeFiles/libnop.dir/src/logger.cpp.o -c /home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/logger.cpp",
+  "file": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/logger.cpp",
+  "output": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-build/CMakeFiles/libnop.dir/src/logger.cpp.o"
+},
+{
+  "directory": "/home/andrezin/alarm/Andre_Castilhano/build",
+  "command": "/usr/bin/c++ -I/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/include -O3 -DNDEBUG -std=gnu++20 -Wall -Wextra -pedantic -Werror -o _deps/libnop-build/CMakeFiles/libnop.dir/src/observable.cpp.o -c /home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/observable.cpp",
+  "file": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/observable.cpp",
+  "output": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-build/CMakeFiles/libnop.dir/src/observable.cpp.o"
+},
+{
+  "directory": "/home/andrezin/alarm/Andre_Castilhano/build",
+  "command": "/usr/bin/c++ -I/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/include -O3 -DNDEBUG -std=gnu++20 -Wall -Wextra -pedantic -Werror -o _deps/libnop-build/CMakeFiles/libnop.dir/src/observer.cpp.o -c /home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/observer.cpp",
+  "file": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/observer.cpp",
+  "output": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-build/CMakeFiles/libnop.dir/src/observer.cpp.o"
+},
+{
+  "directory": "/home/andrezin/alarm/Andre_Castilhano/build",
+  "command": "/usr/bin/c++ -I/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/include -O3 -DNDEBUG -std=gnu++20 -Wall -Wextra -pedantic -Werror -o _deps/libnop-build/CMakeFiles/libnop.dir/src/premise.cpp.o -c /home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/premise.cpp",
+  "file": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/premise.cpp",
+  "output": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-build/CMakeFiles/libnop.dir/src/premise.cpp.o"
+},
+{
+  "directory": "/home/andrezin/alarm/Andre_Castilhano/build",
+  "command": "/usr/bin/c++ -I/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/include -O3 -DNDEBUG -std=gnu++20 -Wall -Wextra -pedantic -Werror -o _deps/libnop-build/CMakeFiles/libnop.dir/src/rule.cpp.o -c /home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/rule.cpp",
+  "file": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/rule.cpp",
+  "output": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-build/CMakeFiles/libnop.dir/src/rule.cpp.o"
+},
+{
+  "directory": "/home/andrezin/alarm/Andre_Castilhano/build",
+  "command": "/usr/bin/c++ -I/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/include -O3 -DNDEBUG -std=gnu++20 -Wall -Wextra -pedantic -Werror -o _deps/libnop-build/CMakeFiles/libnop.dir/src/scheduler.cpp.o -c /home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/scheduler.cpp",
+  "file": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-src/src/scheduler.cpp",
+  "output": "/home/andrezin/alarm/Andre_Castilhano/build/_deps/libnop-build/CMakeFiles/libnop.dir/src/scheduler.cpp.o"
+}
+]

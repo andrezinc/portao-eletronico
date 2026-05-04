@@ -1,0 +1,15 @@
+# ninja log v7
+21	37	1777932226853249787	_deps/libnop-build/CMakeFiles/libnop.dir/src/logger.cpp.o	b525768622fcec5b
+11	261	1777932226843249699	_deps/libnop-build/CMakeFiles/libnop.dir/src/fbe.cpp.o	19bed69e9f9f29f1
+44	755	1777932226874249972	_deps/libnop-build/CMakeFiles/libnop.dir/src/observable.cpp.o	9eb7d868fb7869e7
+5	772	1777932226836249637	_deps/libnop-build/CMakeFiles/libnop.dir/src/attribute.cpp.o	d1f6e4777908b017
+16	858	1777932226848249743	_deps/libnop-build/CMakeFiles/libnop.dir/src/instigation.cpp.o	e1ffe1d04cf0e6c9
+266	941	1777932227099251952	_deps/libnop-build/CMakeFiles/libnop.dir/src/observer.cpp.o	c32589798ef40d
+8	1004	1777932226839249664	_deps/libnop-build/CMakeFiles/libnop.dir/src/condition.cpp.o	1fd2358f9fc1af27
+1	1115	1777932226833249611	_deps/libnop-build/CMakeFiles/libnop.dir/src/action.cpp.o	ad384db310babe53
+761	1313	1777932227595256312	_deps/libnop-build/CMakeFiles/libnop.dir/src/premise.cpp.o	fae0ab84b4eae310
+779	1339	1777932227612256462	_deps/libnop-build/CMakeFiles/libnop.dir/src/rule.cpp.o	aa9a0900746b325f
+861	1506	1777932227691257156	_deps/libnop-build/CMakeFiles/libnop.dir/src/scheduler.cpp.o	9c92a4d0336ec47e
+1509	1628	1777932228338262837	_deps/libnop-build/libnop.a	dcfccbf4b267f295
+947	1823	1777932227776257903	CMakeFiles/gate.dir/src/main.cpp.o	2d90c963542c469d
+1824	1849	1777932228653265601	gate	4dfb6e57fdde597a
